@@ -1,0 +1,251 @@
+{
+  "source": "https://www.inf.uniri.hr/nastava/izvedbeni-planovi (izvedbeni planovi 2026/2027) i plan i program doktorskog studija Informatika (2022, izmjene 2024)",
+  "containers": [
+    {
+      "id": "a1b2c3d4e5f6",
+      "longId": "a1b2c3d4e5f6070809fidit0prijediplomski0informatika000000000000001",
+      "name": "prijediplomski",
+      "image": "fidit/prijediplomski:3god",
+      "command": "./uci --no-sleep",
+      "created": "3 years ago",
+      "status": "Up 2 years",
+      "inspect": {
+        "State": {
+          "Status": "running",
+          "Running": true,
+          "Health": "caffeine: critical",
+          "ExitCode": "not allowed"
+        },
+        "HostConfig": {
+          "RestartPolicy": "always (you can't quit)",
+          "Memory": "whatever is left after exams"
+        },
+        "Config": {
+          "Program": "Sveučilišni prijediplomski studij Informatika",
+          "Duration": "3 godine (6 semestara)",
+          "CurrentlyRunning": "Mrežni i mobilni operacijski sustavi (this seminar)"
+        },
+        "Predmeti": {
+          "1. semestar": [
+            "Matematika 1",
+            "Osnove programiranja",
+            "Osnove informatike",
+            "Multimedijski sustavi",
+            "Osnove ekonomike za informatičare",
+            "Engleski jezik za potrebe IT struke"
+          ],
+          "2. semestar": [
+            "Matematika 2",
+            "Uvod u algoritme i strukture podataka",
+            "Operacijski sustavi",
+            "Modeliranje podataka",
+            "Arhitektura i organizacija računala",
+            "Osnove vjerojatnosti i statistike"
+          ],
+          "3. semestar": [
+            "Matematika 3",
+            "Analiza poslovnih procesa",
+            "Objektno programiranje",
+            "Računalne mreže",
+            "Baze podataka",
+            "Razvoj informacijskih sustava"
+          ],
+          "4. semestar": [
+            "Operacijska istraživanja",
+            "Uvod u programiranje za web",
+            "Algoritmi i strukture podataka",
+            "Upravljanje informatičkim projektima",
+            "Uvod u programsko inženjerstvo",
+            "Sigurnost informacijskih i komunikacijskih sustava"
+          ],
+          "5. semestar": [
+            "Programiranje za web",
+            "Programske paradigme i jezici",
+            "Programiranje za rješavanje složenih problema",
+            "Mrežni i mobilni operacijski sustavi",
+            "Multimedijske tehnologije",
+            "Računalna grafika",
+            "Računalna animacija",
+            "Administriranje i sigurnost baza podataka",
+            "Dizajn korisničkog sučelja i iskustva",
+            "Informacijski sustavi specifične namjene",
+            "Komunikacijske mreže",
+            "Analiza društvenih mreža (ADM)",
+            "Umjetna inteligencija",
+            "Umjetna inteligencija u multimedijskim sustavima (UIMS)",
+            "Uvod u teorijsko računarstvo"
+          ],
+          "6. semestar": [
+            "Stručna praksa",
+            "Razvoj desktop i mobilnih aplikacija",
+            "Programiranje za podatkovnu znanost",
+            "Osnove razvoja računalnih igara",
+            "Dizajniranje multimedije",
+            "Uvod u analizu i vizualizaciju podataka",
+            "Baze podataka nove generacije",
+            "Upravljanje računalnim sustavima",
+            "Optimizacija programskog koda"
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2c3d4e5f6a1",
+      "longId": "b2c3d4e5f6a1070809fidit0diplomski0informatika00000000000000000002",
+      "name": "diplomski",
+      "image": "fidit/diplomski:2god",
+      "command": "./uci --more",
+      "created": "2 years ago",
+      "status": "Up 3 months",
+      "inspect": {
+        "State": {
+          "Status": "running",
+          "Running": true,
+          "Health": "caffeine: very critical",
+          "ExitCode": "only via Stručna praksa"
+        },
+        "HostConfig": {
+          "RestartPolicy": "always (you can't quit)",
+          "Memory": "full of deadlines"
+        },
+        "Config": {
+          "Program": "Sveučilišni diplomski studij Informatika",
+          "Duration": "2 godine (4 semestra)"
+        },
+        "Predmeti": {
+          "Informatika": {
+            "1. semestar": [
+              "Primijenjena multivarijatna analiza podataka za informatičare",
+              "Dubinska analiza podataka",
+              "Infrastruktura za podatke velikog obujma",
+              "Programiranje za umjetnu inteligenciju",
+              "Elektroničko poslovanje i digitalne inovacije",
+              "Informacijska sigurnost i blockchain tehnologije",
+              "Kvantitativne metode za poslovno odlučivanje",
+              "Analiza kompleksnih mreža (AKM)",
+              "E-učenje za obrazovanje i poslovanje",
+              "Razvoj programske podrške uz pomoć umjetne inteligencije",
+              "3D računalno modeliranje",
+              "Inovacijski laboratorij"
+            ],
+            "2. semestar": [
+              "Strojno i duboko učenje",
+              "Analitika podataka velikog obujma",
+              "Prikaz znanja i rezoniranje o znanju",
+              "Programsko inženjerstvo",
+              "Digitalni marketing",
+              "Upravljanje digitalnom transformacijom",
+              "Nerelacijske i distribuirane baze podataka",
+              "Razvoj 3D računalnih igara",
+              "Dizajn interakcije",
+              "Analiza senzorskih podataka"
+            ],
+            "3. semestar": [
+              "Inteligentni informacijski sustavi",
+              "Meko računarstvo",
+              "Poslovna komunikacija i komunikacijske tehnologije",
+              "Strateško planiranje informacijskih sustava",
+              "Podatkovna inteligencija",
+              "Tehnologije interaktivnog weba",
+              "Poslovne simulacije",
+              "Računalni vid",
+              "Metode obrade prirodnog jezika",
+              "Komunikacija čovjek stroj",
+              "Inovacijski laboratorij"
+            ],
+            "4. semestar": [
+              "Stručna praksa"
+            ]
+          },
+          "Informatika (nastavnički smjer)": {
+            "1. semestar": [
+              "Dubinska analiza podataka",
+              "E-učenje za obrazovanje i poslovanje",
+              "Kvantitativne metode za poslovno odlučivanje"
+            ],
+            "2. semestar": [
+              "Strojno i duboko učenje",
+              "Prikaz znanja i rezoniranje o znanju",
+              "Digitalni marketing",
+              "Upravljanje digitalnom transformacijom",
+              "3D računalno modeliranje",
+              "Razvoj 3D računalnih igara"
+            ],
+            "3. semestar": [
+              "Komunikacija čovjek stroj",
+              "Metodika nastave informatike 1",
+              "Elektroničko poslovanje i digitalne inovacije",
+              "Informacijska sigurnost i blockchain tehnologije",
+              "Poslovna komunikacija i komunikacijske tehnologije"
+            ],
+            "4. semestar": [
+              "Metodika nastave informatike 2",
+              "Nastavna praksa",
+              "Primijenjena analitika učenja",
+              "Prikaz znanja i rezoniranje o znanju",
+              "Digitalni marketing",
+              "Upravljanje digitalnom transformacijom",
+              "3D računalno modeliranje",
+              "Razvoj 3D računalnih igara"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "c3d4e5f6a1b2",
+      "longId": "c3d4e5f6a1b2070809fidit0doktorski0informatika00000000000000000003",
+      "name": "doktorski",
+      "image": "fidit/doktorski:???",
+      "command": "./istrazuj",
+      "created": "a long time ago",
+      "status": "Restarting (thesis)",
+      "inspect": {
+        "State": {
+          "Status": "restarting",
+          "Running": "technically",
+          "Health": "caffeine: is a lifestyle",
+          "RestartCount": "lost count"
+        },
+        "HostConfig": {
+          "RestartPolicy": "until thesis is accepted",
+          "Memory": "only for literature"
+        },
+        "Config": {
+          "Program": "Doktorski studij Informatika",
+          "Duration": "3 godine (in theory)"
+        },
+        "Thesis": "in progress (since forever)",
+        "Kolegiji": {
+          "Obvezni": [
+            "Metodologija znanstvenog rada"
+          ],
+          "Izborni (1./3. semestar)": [
+            "Statistička analiza rezultata znanstvenog istraživanja",
+            "Otkrivanje informacija i znanja iz teksta",
+            "Računalni vid i analiza uzoraka",
+            "Računalna obrada govora i jezika",
+            "Strojno prevođenje",
+            "Računalna lingvistika",
+            "Skladištenje podataka za poslovnu inteligenciju",
+            "Odabrane teme iz informacijskih sustava",
+            "Sustavi za računalom podržano učenje",
+            "Interaktivna multimedija"
+          ],
+          "Izborni (2./4. semestar)": [
+            "Otkrivanje znanja iz mreža",
+            "Analiza i praćenje mrežnih izvora informacija",
+            "Digitalna obrada i analiza slika",
+            "Biometrija",
+            "Dizajniranje e-učenja",
+            "Tehnike i modeli za dubinsku analizu podataka",
+            "Računalom potpomognuto učenje jezika",
+            "Odabrane teme iz baza podataka",
+            "Konceptualno modeliranje složenih sustava",
+            "Računalna biokemija i biofizika"
+          ]
+        }
+      }
+    }
+  ]
+}

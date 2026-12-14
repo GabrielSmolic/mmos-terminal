@@ -1,0 +1,224 @@
+/* Boje na jednom mjestu: promjena teme = promjena ovih varijabli. */
+:root {
+  --bg: #0c0c0c;
+  --fg: #cccccc;
+  --dim: #767676;
+  --green: #16c60c;   /* korisnik@host i postojeće naredbe */
+  --blue: #3b78ff;    /* putanja i folderi */
+  --yellow: #f9f1a5;
+  --red: #e74856;
+  --user-color: var(--green);  /* mijenja ih naredba customize (js/windows.js) */
+  --cmd-color: var(--green);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: "Ubuntu Mono", "DejaVu Sans Mono", "Cascadia Mono", Consolas, monospace;
+  font-size: 16px;
+  line-height: 1.35;
+}
+
+body {
+  cursor: text; /* klik bilo gdje fokusira unos (vidi js/terminal.js) */
+}
+
+#terminal {
+  padding: 0.5rem 0.75rem 2rem;
+}
+
+/* Svaki redak ispisa. pre-wrap čuva razmake (tablice, JSON) i lomi preduge retke. */
+.line {
+  white-space: pre-wrap;
+  word-break: break-word;
+  min-height: 1.35em;
+}
+
+.dim   { color: var(--dim); }
+.warn  { color: var(--yellow); }
+.error { color: var(--red); }
+.ok    { color: var(--green); }
+.dir   { color: var(--blue); font-weight: bold; }
+.line a { color: var(--blue); }
+
+/* Dijelovi prompta: guest@mmos (zeleno) : putanja (plavo) $ */
+.p-user { color: var(--user-color); font-weight: bold; }
+.p-path { color: var(--blue); font-weight: bold; }
+
+/* Redak za unos: prompt i polje u istom retku. */
+#prompt-line {
+  display: flex;
+  align-items: baseline;
+}
+
+#prompt-line[hidden] {
+  display: none;
+}
+
+#prompt {
+  white-space: pre;
+}
+
+.input-wrap {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+}
+
+/* Polje za unos ima proziran tekst; vidi se samo kursor. Tekst crta #mirror ispod. */
+#cmd {
+  position: relative;
+  width: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  padding: 0;
+  font: inherit;
+  color: transparent;
+  caret-color: var(--fg);
+}
+
+#mirror {
+  position: absolute;
+  inset: 0;
+  white-space: pre;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.hl-cmd { color: var(--cmd-color); }
+
+/* Lažni pad sustava: crni ekran preko svega. */
+#crash {
+  position: fixed;
+  inset: 0;
+  background: #000;
+  color: var(--fg);
+  padding: 1rem;
+  white-space: pre-wrap;
+  z-index: 10;
+  cursor: wait;
+}
+
+/* Animacije (tree, donut): redci se ne smiju lomiti, a na mobitelu se smanje. */
+.art {
+  white-space: pre;
+  line-height: 1.1;
+  font-size: min(1em, 2.6vw);
+  overflow: hidden;
+}
+
+/* Prozori (customize, potpis). */
+.win {
+  max-width: min(30rem, 94vw);
+  padding: 1rem;
+  background: #1e1e1e;
+  color: #cccccc;
+  border: 1px solid #767676;
+  font: inherit;
+}
+
+.win::backdrop { background: rgba(0, 0, 0, 0.6); }
+
+.win h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1em;
+}
+
+.win p { margin: 0 0 0.75rem; }
+.win .dim { color: #9a9a9a; }
+
+.win canvas {
+  display: block;
+  width: 100%;
+  margin-bottom: 0.75rem;
+  background: #f4f0e4;
+  cursor: crosshair;
+  touch-action: none; /* prst crta, ne pomiče stranicu */
+}
+
+.win-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.win-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.win button {
+  padding: 0.3rem 0.8rem;
+  background: #333333;
+  color: inherit;
+  border: 1px solid #767676;
+  font: inherit;
+  cursor: pointer;
+}
+
+.win button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* Pisaća mašina: papir preko cijelog ekrana. */
+.tw {
+  position: fixed;
+  inset: 0;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  background: #2b2622;
+  color: #e8e0d0;
+}
+
+.tw-title,
+.tw-bar { padding: 0.5rem 0.75rem; }
+
+.tw-paper {
+  flex: 1;
+  width: min(46rem, 100%);
+  margin: 0 auto;
+  padding: 2rem;
+  background: #f4efe1;
+  color: #26221e;
+  border: none;
+  outline: none;
+  resize: none;
+  font: 1.1rem/1.6 "American Typewriter", "Courier New", Courier, monospace;
+}
+
+.tw-bar {
+  display: flex;
+  gap: 1ch;
+}
+
+.tw-cmd {
+  flex: 1;
+  min-width: 0;
+  background: transparent;
+  color: inherit;
+  border: none;
+  outline: none;
+  font: inherit;
+}
+
+.tw-cmd[hidden] { display: none; }
+
+@media (max-width: 600px) {
+  html,
+  body {
+    font-size: 13px;
+  }
+}

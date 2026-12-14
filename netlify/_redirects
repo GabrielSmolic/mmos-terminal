@@ -1,0 +1,4 @@
+# Netlify je samo lako pamtljiva adresa: sve zahtjeve prosljeđuje Docker
+# kontejneru na Azure Container Apps. Status 200 = proxy (adresa u pregledniku
+# se ne mijenja). Ako se Azure okruženje napravi iznova, ovdje treba nova adresa.
+/*  https://mmos-terminal.ashyfield-e8a30781.austriaeast.azurecontainerapps.io/:splat  200

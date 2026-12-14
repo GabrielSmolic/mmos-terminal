@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>guest@mmos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Cijela stranica je jedan "terminal": gore ispis, dolje redak za unos. -->
+  <main id="terminal" aria-label="Terminal">
+    <!-- Ovdje js/terminal.js dopisuje ispis naredbi. -->
+    <div id="output" aria-live="polite"></div>
+
+    <!-- Redak za unos. Prompt (guest@mmos:~$) ili pitanje (npr. "are you sure?") crta JS. -->
+    <form id="prompt-line" autocomplete="off">
+      <label id="prompt" for="cmd"></label>
+      <div class="input-wrap">
+        <!-- "Zrcalo" iza polja za unos: isti tekst, ali obojan (postojeća naredba = zeleno). -->
+        <div id="mirror" aria-hidden="true"></div>
+        <input id="cmd" type="text" spellcheck="false" autocapitalize="off" autocorrect="off" autofocus>
+      </div>
+    </form>
+  </main>
+
+  <!-- Prekrivač za lažni pad sustava (sudo mmos update && upgrade, 3. put). -->
+  <div id="crash" hidden></div>
+
+  <noscript>This terminal needs JavaScript.</noscript>
+
+  <!-- type="module": js/main.js uvozi ostale datoteke iz js/ (import/export). -->
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
